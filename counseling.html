@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الإرشاد التربوي | مدرسة البقعة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --p: #0f172a; --teal: #14b8a6; }
+        body { font-family: 'Cairo'; background: #f0fdfa; color: var(--p); margin: 0; }
+        .hero-small { background: var(--teal); color: white; padding: 60px 8%; text-align: center; }
+        .content-box { max-width: 900px; margin: -40px auto 50px; background: white; padding: 50px; border-radius: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        h2 { color: var(--teal); border-right: 5px solid var(--teal); padding-right: 15px; margin: 30px 0 15px; }
+        .icon-list { list-style: none; margin-top: 20px; }
+        .icon-list li { margin-bottom: 15px; font-size: 1.1rem; }
+        .icon-list i { color: var(--teal); margin-left: 10px; }
+        .back { display: inline-block; margin-top: 30px; text-decoration: none; color: var(--teal); font-weight: 900; }
+    </style>
+</head>
+<body>
+    <div class="hero-small">
+        <h1>قسم الإرشاد التربوي والنفسي</h1>
+        <p>نحن هنا لنسمعك، لنوجهك، ولندعم مستقبلك</p>
+    </div>
+
+    <div class="content-box">
+        <h2>رؤية القسم</h2>
+        <p>يسعى قسم الإرشاد في مدرسة البقعة إلى بناء شخصية الطالب المتزنة نفسياً واجتماعياً، ومساعدته على اكتشاف قدراته وميوله المهنية بما يتناسب مع متطلبات سوق العمل.</p>
+        
+        <h2>خدماتنا للطلاب</h2>
+        <ul class="icon-list">
+            <li><i class="fas fa-check-circle"></i> جلسات الإرشاد الفردي والجمعي.</li>
+            <li><i class="fas fa-check-circle"></i> توجيه طلاب العاشر نحو المسارات الأكاديمية والمهنية (BTEC).</li>
+            <li><i class="fas fa-check-circle"></i> حل المشكلات السلوكية والتحصيلية.</li>
+            <li><i class="fas fa-check-circle"></i> برامج التوعية بمخاطر التدخين والتنمر.</li>
+        </ul>
+
+        <h2>صندوق المقترحات</h2>
+        <p>عزيزي الطالب، خصوصيتك تهمنا. يمكنك مراجعة المرشد التربوي في مكتبه الطابق الأول لمناقشة أي موضوع بخصوصية تامة.</p>
+        
+        <a href="index.html" class="back"><i class="fas fa-chevron-right"></i> عودة للصفحة الرئيسية</a>
+    </div>
+    <script>
+    // 1. منع القائمة اليمنى نهائياً
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+    // 2. منع اختصارات لوحة المفاتيح والـ DevTools
+    document.onkeydown = function(e) {
+        // منع F12
+        if(e.keyCode == 123) return false;
+
+        // منع Ctrl+U (رؤية السورس)
+        if(e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) return false;
+
+        // منع اختصارات الـ Inspect Element (Ctrl+Shift+I / J / C)
+        if(e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0))) return false;
+
+        // منع Ctrl+S لحفظ الصفحة
+        if(e.ctrlKey && e.keyCode == 'S'.charCodeAt(0)) return false;
+    };
+
+    // 3. رسالة تحذيرية في الكونسول (اختياري)
+    console.log("%cتوقف! 🛑 هذا الموقع محمي بحقوق الملكية لأسامة أبو عليا.", "color: red; font-size: 25px; font-weight: bold;");
+</script>
+</body>
+</html>

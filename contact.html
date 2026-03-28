@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تواصل معنا | مدرسة البقعة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-database-compat.js"></script>
+
+    <style>
+        body { font-family: 'Cairo'; background: #f0f2f5; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        .contact-card { background: white; width: 90%; max-width: 500px; padding: 40px; border-radius: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.1); border-top: 10px solid #d4af37; }
+        h2 { text-align: center; color: #0f172a; font-weight: 900; }
+        input, textarea { width: 100%; padding: 15px; margin-top: 10px; border: 2px solid #eee; border-radius: 12px; font-family: 'Cairo'; box-sizing: border-box; }
+        button { background: #0f172a; color: white; border: none; padding: 15px; width: 100%; border-radius: 12px; font-weight: 900; margin-top: 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="contact-card">
+        <h2>ارسل رسالة للإدارة 📧</h2>
+        <form action="https://formspree.io/f/mqakvjge" method="POST">
+            <input type="text" name="name" placeholder="اسمك الكامل" required>
+            <input type="email" name="_replyto" placeholder="بريدك الإلكتروني" required>
+            <textarea name="message" rows="5" placeholder="كيف يمكننا مساعدتك؟" required></textarea>
+            <button type="submit">إرسال الآن 🚀</button>
+        </form>
+        <div style="margin-top: 20px; text-align: center; font-size: 0.9rem; color: #666;">
+            رقم التواصل: <span id="phoneLink">...</span>
+        </div>
+    </div>
+
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyDVMIh3uov0-TN4zOyQ3yfScbH2hy31xDA",
+            authDomain: "baqaasystem.firebaseapp.com",
+            databaseURL: "https://baqaasystem-default-rtdb.europe-west1.firebasedatabase.app",
+            projectId: "baqaasystem",
+            appId: "1:1003186010641:web:0ee1efdd0f6196505d0fb0"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.database();
+
+        // سحب الرقم فوراً من السحاب
+        db.ref('school_data').on('value', (snap) => {
+            const data = snap.val();
+            if(data) document.getElementById('phoneLink').innerText = data.sitePhone;
+        });
+    </script>
+    <script>
+    // 1. منع القائمة اليمنى نهائياً
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+    // 2. منع اختصارات لوحة المفاتيح والـ DevTools
+    document.onkeydown = function(e) {
+        // منع F12
+        if(e.keyCode == 123) return false;
+
+        // منع Ctrl+U (رؤية السورس)
+        if(e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) return false;
+
+        // منع اختصارات الـ Inspect Element (Ctrl+Shift+I / J / C)
+        if(e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0))) return false;
+
+        // منع Ctrl+S لحفظ الصفحة
+        if(e.ctrlKey && e.keyCode == 'S'.charCodeAt(0)) return false;
+    };
+
+    // 3. رسالة تحذيرية في الكونسول (اختياري)
+    console.log("%cتوقف! 🛑 هذا الموقع محمي بحقوق الملكية لأسامة أبو عليا.", "color: red; font-size: 25px; font-weight: bold;");
+</script>
+</body>
+</html>

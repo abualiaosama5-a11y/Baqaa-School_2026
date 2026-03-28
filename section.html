@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الأقسام والمختبرات | مدرسة البقعة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --p: #0f172a; --g: #d4af37; --bg: #f1f5f9; }
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Cairo'; }
+        body { background: var(--bg); color: var(--p); line-height: 1.6; }
+        .header { background: var(--p); color: white; padding: 60px 8%; text-align: center; clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); }
+        .container { padding: 80px 8%; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .sec-card { background: white; border-radius: 25px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.05); transition: 0.4s; }
+        .sec-card:hover { transform: translateY(-15px); box-shadow: 0 20px 45px rgba(212,175,55,0.2); }
+        .sec-img { height: 200px; background: #ddd; position: relative; }
+        .sec-content { padding: 30px; }
+        .sec-content h3 { color: var(--g); font-size: 1.8rem; margin-bottom: 15px; }
+        .back-btn { position: fixed; bottom: 30px; left: 30px; background: var(--g); color: var(--p); padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: 900; box-shadow: 0 10px 20px rgba(0,0,0,0.1); z-index: 100; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>الأقسام والمرافق التعليمية</h1>
+        <p>بيئة تعليمية متطورة تواكب العصر الرقمي</p>
+    </header>
+
+    <div class="container">
+        <div class="sec-card">
+            <div class="sec-img" style="background: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=600') center/cover;"></div>
+            <div class="sec-content">
+                <h3>مختبر تكنولوجيا المعلومات</h3>
+                <p>مجهز بأحدث أجهزة الحاسوب لدعم تخصصات BTEC والبرمجة والتصميم الجرافيكي.</p>
+            </div>
+        </div>
+        <div class="sec-card">
+            <div class="sec-img" style="background: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=600') center/cover;"></div>
+            <div class="sec-content">
+                <h3>قسم الهندسة الميكانيكية</h3>
+                <p>قاعات تدريبية متخصصة تحتوي على نماذج محاكاة وأدوات هندسية متطورة.</p>
+            </div>
+        </div>
+        <div class="sec-card">
+            <div class="sec-img" style="background: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=600') center/cover;"></div>
+            <div class="sec-content">
+                <h3>المختبر العلمي المركزي</h3>
+                <p>لإجراء التجارب الكيميائية والفيزيائية ضمن معايير السلامة العامة العالية.</p>
+            </div>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-btn"><i class="fas fa-arrow-right"></i> العودة للرئيسية</a>
+    <script>
+    // 1. منع القائمة اليمنى نهائياً
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+    // 2. منع اختصارات لوحة المفاتيح والـ DevTools
+    document.onkeydown = function(e) {
+        // منع F12
+        if(e.keyCode == 123) return false;
+
+        // منع Ctrl+U (رؤية السورس)
+        if(e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) return false;
+
+        // منع اختصارات الـ Inspect Element (Ctrl+Shift+I / J / C)
+        if(e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0))) return false;
+
+        // منع Ctrl+S لحفظ الصفحة
+        if(e.ctrlKey && e.keyCode == 'S'.charCodeAt(0)) return false;
+    };
+
+    // 3. رسالة تحذيرية في الكونسول (اختياري)
+    console.log("%cتوقف! 🛑 هذا الموقع محمي بحقوق الملكية لأسامة أبو عليا.", "color: red; font-size: 25px; font-weight: bold;");
+</script>
+</body>
+</html>

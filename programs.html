@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>البرامج التعليمية | مدرسة البقعة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --p: #0f172a; --a: #d4af37; --bg: #f8fafc; }
+        body { font-family: 'Cairo'; margin: 0; background: var(--bg); color: var(--p); }
+        
+        .prog-hero { 
+            background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)), url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1920');
+            height: 60vh; background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+        }
+        
+        .prog-container { padding: 100px 8%; }
+        .prog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; }
+        
+        .prog-card { 
+            background: white; border-radius: 30px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            transition: 0.5s; border: 1px solid #eee;
+        }
+        .prog-card:hover { transform: translateY(-20px); border-color: var(--a); }
+        .prog-img { height: 250px; background-size: cover; background-position: center; }
+        .prog-body { padding: 40px; }
+        .prog-body h2 { font-weight: 900; margin-bottom: 20px; color: var(--p); }
+        .prog-body p { line-height: 1.8; color: #64748b; margin-bottom: 25px; }
+        
+        .badge { background: var(--a); color: var(--p); padding: 5px 15px; border-radius: 50px; font-weight: 900; font-size: 0.8rem; }
+        
+        .btec-special { background: var(--p); color: white; padding: 100px 8%; border-radius: 50px; margin: 50px 0; }
+        .stats { display: flex; justify-content: space-around; text-align: center; margin-top: 50px; }
+        .stat-item h3 { font-size: 3rem; color: var(--a); margin: 0; }
+
+        footer { background: var(--p); color: white; padding: 50px; text-align: center; }
+        .back-home { position: fixed; bottom: 30px; left: 30px; background: var(--a); color: var(--p); padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: 900; box-shadow: 0 10px 20px rgba(0,0,0,0.2); z-index: 100; }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-home"><i class="fas fa-arrow-right"></i> العودة للرئيسية</a>
+
+    <section class="prog-hero">
+        <div>
+            <h1 style="font-size: 4rem; font-weight: 900;">مساراتنا التعليمية</h1>
+            <p style="font-size: 1.5rem; opacity: 0.8;">نفتح لك آفاق المستقبل عبر برامج أكاديمية ومهنية عالمية</p>
+        </div>
+    </section>
+
+    <div class="prog-container">
+        <div class="prog-grid">
+            <div class="prog-card">
+                <div class="prog-img" style="background-image: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800');"></div>
+                <div class="prog-body">
+                    <span class="badge">دولي - BTEC</span>
+                    <h2>مسار الهندسة </h2>
+                    <p>برنامج مهني متقدم يركز على الإلكترونيات، الميكانيكا، وأنظمة التحكم. يحصل الطالب على شهادة Pearson البريطانية المعترف بها عالمياً.</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check-circle" style="color: var(--a);"></i> تدريب عملي في مختبرات متطورة</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--a);"></i> اعتماد دولي للمهنة</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="prog-card">
+                <div class="prog-img" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800');"></div>
+                <div class="prog-body">
+                    <span class="badge">دولي - BTEC</span>
+                    <h2>تكنولوجيا المعلومات IT</h2>
+                    <p>إعداد مبرمجين ومحللي نظم قادرين على مواكبة سوق العمل الرقمي. يشمل البرمجة، الشبكات، والأمن السيبراني.</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check-circle" style="color: var(--a);"></i> لغات البرمجة الحديثة</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--a);"></i> إدارة قواعد البيانات</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="prog-card">
+                <div class="prog-img" style="background-image: url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?q=80&w=800');"></div>
+                <div class="prog-body">
+                    <span class="badge">محلي - ثانوي</span>
+                    <h2>المسار الأكاديمي (علمي/أدبي)</h2>
+                    <p>التعليم الثانوي العام بتركيز عالٍ على المواد العلمية والأدبية لتهيئة الطلاب لاجتياز امتحان الثانوية العامة (التوجيهي) بتفوق.</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check-circle" style="color: var(--a);"></i> نخبة من المعلمين ذوي الخبرة</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--a);"></i> حصص تقوية واختبارات تجريبية</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="btec-special">
+            <h2 style="font-size: 3rem; text-align: center;">لماذا تختار BTEC في مدرستنا؟</h2>
+            <p style="text-align: center; max-width: 800px; margin: 20px auto; opacity: 0.8;">نظام التعليم البريطاني BTEC يوفر للطالب مهارات عملية حقيقية بعيداً عن التلقين، مما يجعله الخيار الأول للشركات الكبرى والمصانع.</p>
+            <div class="stats">
+                <div class="stat-item"><h3>85%</h3><p>تدريب عملي</p></div>
+                <div class="stat-item"><h3>100%</h3><p>اعتماد دولي</p></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة مدرسة البقعة الثانوية للبنين &copy; 2026</p>
+    </footer>
+<script>
+    // 1. منع القائمة اليمنى نهائياً
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+    // 2. منع اختصارات لوحة المفاتيح والـ DevTools
+    document.onkeydown = function(e) {
+        // منع F12
+        if(e.keyCode == 123) return false;
+
+        // منع Ctrl+U (رؤية السورس)
+        if(e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) return false;
+
+        // منع اختصارات الـ Inspect Element (Ctrl+Shift+I / J / C)
+        if(e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0))) return false;
+
+        // منع Ctrl+S لحفظ الصفحة
+        if(e.ctrlKey && e.keyCode == 'S'.charCodeAt(0)) return false;
+    };
+
+    // 3. رسالة تحذيرية في الكونسول (اختياري)
+    console.log("%cتوقف! 🛑 هذا الموقع محمي بحقوق الملكية لأسامة أبو عليا.", "color: red; font-size: 25px; font-weight: bold;");
+</script>
+</body>
+</html>

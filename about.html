@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>رؤيتنا ورسالتنا | مدرسة البقعة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --p: #0f172a; --g: #d4af37; --bg: #f8fafc; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo'; }
+        body { background: var(--bg); color: var(--p); line-height: 1.8; }
+
+        .top-nav { padding: 20px 8%; background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center; }
+        .about-hero { height: 40vh; background: var(--p); color: white; display: flex; align-items: center; justify-content: center; text-align: center; }
+        
+        .container { padding: 100px 8%; max-width: 1400px; margin: 0 auto; }
+        .row { display: flex; gap: 60px; align-items: center; margin-bottom: 100px; }
+        .row:nth-child(even) { flex-direction: row-reverse; }
+        .col-text { flex: 1; }
+        .col-img { flex: 1; position: relative; }
+        .col-img img { width: 100%; border-radius: 50px; box-shadow: 30px 30px 0 var(--g); }
+        
+        .title { font-size: 3rem; font-weight: 900; margin-bottom: 25px; color: var(--p); }
+        .gold-line { width: 100px; height: 6px; background: var(--g); margin-bottom: 30px; }
+        .text { font-size: 1.3rem; color: #445; text-align: justify; }
+
+        .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px; }
+        .v-card { background: white; padding: 40px; border-radius: 30px; text-align: center; transition: 0.3s; }
+        .v-card:hover { background: var(--p); color: white; }
+        .v-card i { font-size: 3rem; color: var(--g); margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <nav class="top-nav">
+        <h2>مدرسة البقعة</h2>
+        <a href="index.html" style="text-decoration: none; color: var(--p); font-weight: 900;"><i class="fas fa-arrow-right"></i> العودة للرئيسية</a>
+    </nav>
+
+    <header class="about-hero">
+        <h1>من نحن.. وماذا نسعى لتحقيقه</h1>
+    </header>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-text">
+                <h2 class="title">رؤيتنا الاستراتيجية</h2>
+                <div class="gold-line"></div>
+                <p class="text">
+                    نطمح في مدرسة البقعة الثانوية للبنين أن نكون الخيار الأول والبيئة التعليمية الأكثر ابتكاراً في المملكة. رؤيتنا لا تتوقف عند حدود النجاح الأكاديمي، بل تمتد لتشمل الريادة في التعليم المهني والتقني، وبناء مجتمع مدرسي قائم على القيم الإسلامية والوطنية، وتخريج كوادر قادرة على المنافسة في الثورة الصناعية الرابعة.
+                </p>
+            </div>
+            <div class="col-img">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756ebafe1?q=80&w=800">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-text">
+                <h2 class="title">رسالتنا التربوية</h2>
+                <div class="gold-line"></div>
+                <p class="text">
+                    رسالتنا هي توفير تعليم نوعي وشامل يجمع بين الأصالة والمعاصرة. نحن نلتزم بتطوير مهارات التفكير الناقد والإبداع لدى طلابنا، وتوفير كافة الإمكانات التقنية والمختبرات الحديثة التي تدعم مسيرتهم. كما نسعى لتعميق الشراكة مع المجتمع المحلي وأولياء الأمور لضمان بيئة تعليمية آمنة ومحفزة تضمن للطالب مستقبلاً وظيفياً وأكاديمياً مشرقاً.
+                </p>
+            </div>
+            <div class="col-img">
+                <img src="https://images.unsplash.com/photo-1510531704581-5b2870972060?q=80&w=800">
+            </div>
+        </div>
+
+        <h2 style="text-align: center; font-size: 2.5rem; font-weight: 900;">قيمنا الجوهرية</h2>
+        <div class="values-grid">
+            <div class="v-card"><i class="fas fa-star"></i><h3>التميز</h3><p>نسعى دائماً للأفضل في كل شيء.</p></div>
+            <div class="v-card"><i class="fas fa-handshake"></i><h3>الأمانة</h3><p>الصدق والإخلاص أساس تعاملنا.</p></div>
+            <div class="v-card"><i class="fas fa-lightbulb"></i><h3>الابتكار</h3><p>نشجع الأفكار الجديدة والخلاقة.</p></div>
+            <div class="v-card"><i class="fas fa-shield-alt"></i><h3>الانتماء</h3><p>حب الوطن هو بوصلتنا الأولى.</p></div>
+        </div>
+    </div>
+
+    <footer style="background: var(--p); color: white; padding: 40px; text-align: center;">
+        <p>© 2026 مدرسة البقعة الثانوية - قسم الجودة والتميز</p>
+    </footer>
+<script>
+    // 1. منع القائمة اليمنى نهائياً
+    document.addEventListener('contextmenu', e => e.preventDefault());
+
+    // 2. منع اختصارات لوحة المفاتيح والـ DevTools
+    document.onkeydown = function(e) {
+        // منع F12
+        if(e.keyCode == 123) return false;
+
+        // منع Ctrl+U (رؤية السورس)
+        if(e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) return false;
+
+        // منع اختصارات الـ Inspect Element (Ctrl+Shift+I / J / C)
+        if(e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0) || e.keyCode == 'C'.charCodeAt(0))) return false;
+
+        // منع Ctrl+S لحفظ الصفحة
+        if(e.ctrlKey && e.keyCode == 'S'.charCodeAt(0)) return false;
+    };
+
+    // 3. رسالة تحذيرية في الكونسول (اختياري)
+    console.log("%cتوقف! 🛑 هذا الموقع محمي بحقوق الملكية لأسامة أبو عليا.", "color: red; font-size: 25px; font-weight: bold;");
+</script>
+</body>
+</html>
